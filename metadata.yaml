@@ -1,6 +1,8 @@
 homepage: "https://dialoghub.cloud"
 documentation: "https://github.com/DenITHub/dialoghub-gtm-template#readme"
 versions:
+  - sha: "34480d5d9f2eedd1ec643974863719193cfcb6c4"
+    changeNotes: "v0.1.2 — add DialogHub brand icon to the template (gallery listing logo)."
   - sha: "5e05c587ab171c3a9ebca1bfba842c7586b7af3a"
     changeNotes: "v0.1.1 — signup link routes to the free-signup path (?plan=free&source=gtm) so GTM installs deliver the free tier, not starter (ADR-007 G6)."
   - sha: "501798b0ec851bd791582217576cc3fc27fe67a8"
