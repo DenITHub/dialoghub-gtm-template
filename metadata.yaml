@@ -1,0 +1,5 @@
+homepage: "https://dialoghub.cloud"
+documentation: "https://github.com/DenITHub/dialoghub-gtm-template#readme"
+versions:
+  - sha: "501798b"
+    changeNotes: "Initial release — DialogHub Chat Widget (ADR-009): config-resolved widget inject (window.DialogHubConfig.tenantId), consent-gated (functionality_storage), inject_script pinned to https://dialoghub.cloud/widget.js."
