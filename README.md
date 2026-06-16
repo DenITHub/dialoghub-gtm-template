@@ -17,7 +17,7 @@ separate product.
 ## Get a Tenant ID
 
 No DialogHub account yet? Get a **free** widget (no card) at
-**https://dialoghub.cloud/signup?source=gtm** and copy the Tenant ID from the
+**https://dialoghub.cloud/signup?plan=free&source=gtm** and copy the Tenant ID from the
 install screen.
 
 ## Install (once published)

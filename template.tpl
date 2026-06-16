@@ -21,7 +21,7 @@ ___INFO___
     "id": "brand_dummy",
     "displayName": "DialogHub"
   },
-  "description": "Add the DialogHub AI chat \u0026 lead-capture widget to your site. Enter your DialogHub Tenant ID — get one free at https://dialoghub.cloud/signup?source\u003dgtm . Free tenants render a lead-capture bubble; paid tenants get the AI chat. The widget host (dialoghub.cloud) decides AI vs lead-capture, so no per-plan configuration is needed here.",
+  "description": "Add the DialogHub AI chat \u0026 lead-capture widget to your site. Enter your DialogHub Tenant ID — get one free at https://dialoghub.cloud/signup?plan\u003dfree\u0026source\u003dgtm . Free tenants render a lead-capture bubble; paid tenants get the AI chat. The widget host (dialoghub.cloud) decides AI vs lead-capture, so no per-plan configuration is needed here.",
   "containerContexts": [
     "WEB"
   ]
@@ -36,7 +36,7 @@ ___TEMPLATE_PARAMETERS___
     "name": "tenantId",
     "displayName": "DialogHub Tenant ID",
     "simpleValueType": true,
-    "help": "Your DialogHub Tenant ID (looks like \"fb_...\"). Don\u0027t have one? Get a free widget at https://dialoghub.cloud/signup?source\u003dgtm and copy the Tenant ID from the install screen.",
+    "help": "Your DialogHub Tenant ID (looks like \"fb_...\"). Don\u0027t have one? Get a free widget at https://dialoghub.cloud/signup?plan\u003dfree\u0026source\u003dgtm and copy the Tenant ID from the install screen.",
     "valueValidators": [
       {
         "type": "NON_EMPTY"
